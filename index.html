@@ -129,7 +129,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 <small>DA321 · Eunyoung Chang · Stack Overflow Developer Survey 2026</small>
 <h1>The AI Trust Gap</h1>
 <p class="hook"><span class="big" id="heroStat"></span>of developers who use coding AI <em>every day</em> still limit when they trust it.</p>
-<p class="sub">Frequent use is not broad trust. So what should developer training teach — and to whom?</p>
+<p class="sub">Frequent use is not broad trust. So what should developer training teach, and to whom?</p>
 <section class="kpis" aria-label="Key indicators" id="kpis"></section>
 <p class="definition">Guarded trust = verify output first, rely on AI only for low-risk work, or distrust it for most work. Matched cohort: respondents who answered both coding-assistant frequency and workplace trust.</p>
 </header>
@@ -141,7 +141,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 <!-- 01 -->
 <section class="chapter" id="c1">
 <p class="kicker"><span>01</span>The surprise</p>
-<h2>Daily users trust AI more broadly — yet most still hold back.</h2>
+<h2>Daily users trust AI more broadly, yet most still hold back.</h2>
 <p class="lede">Guarded trust falls as use rises, but it never becomes the minority. Among daily users, the single largest group verifies output before relying on it.</p>
 <div class="contrast" id="contrast"></div>
 <article>
@@ -149,7 +149,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 <h3>Verification first is the largest daily segment</h3>
 <div class="keys" id="keys"></div>
 <div id="stacks"></div>
-<p class="callout"><b>Verification is the largest daily segment (47.4%)</b> — about 69% of guarded daily users. For many, easy verification is a condition for trust.<sup><a href="#ref1">1</a>,<a href="#ref3">3</a></sup></p>
+<p class="callout"><b>Verification is the largest daily segment (47.4%),</b> about 69% of guarded daily users. For many, easy verification is a condition for trust.<sup><a href="#ref1">1</a>,<a href="#ref3">3</a></sup></p>
 <p class="callout"><b>Daily use coexists with guarded trust (68.4%).</b> METR's 2025 trial found experienced maintainers took 19% longer with AI access; self-reported use says little about whether work was checked.<sup><a href="#ref2">2</a></sup></p>
 </article>
 </section>
@@ -171,7 +171,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 </article>
 <article>
 <p class="label">Focal case · 0–4 years coding (n = 632)</p>
-<h3>Beginners use AI daily less often — and are slightly less often guarded</h3>
+<h3>Beginners use AI daily less often and are slightly less often guarded</h3>
 <div class="legend"><span><i class="sw"></i>0–4 years</span><span><i class="sw peer"></i>Peers, 5+ years</span></div>
 <div id="focal"></div>
 </article>
@@ -181,7 +181,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 <!-- 03 -->
 <section class="chapter" id="c3">
 <p class="kicker"><span>03</span>Why</p>
-<h2>What tracks guarded trust is perceived ability on complex tasks — not years of experience.</h2>
+<h2>What tracks guarded trust is perceived ability on complex tasks, not years of experience.</h2>
 <p class="lede">Five candidate drivers were tested together. Complex-task perception dominates, frequency is second, and experience is not significant once the others are held constant.</p>
 <div class="grid wide">
 <article>
@@ -196,7 +196,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 <h3>Two exceptions that persist</h3>
 <div class="anom"><strong class="neg">−10.1</strong><div><p><b>Weekly users · broad trust incl. key decisions</b></p><p class="note">41 observed vs 174.7 expected under independence.</p></div></div>
 <div class="anom"><strong class="pos">+10.0</strong><div><p><b>Monthly / infrequent · distrust most</b></p><p class="note">157 observed vs 72.3 expected.</p></div></div>
-<p class="note">Pearson residuals. The direction of both persists among primary coders and among respondents with known experience — a check against a data artifact.</p>
+<p class="note">Pearson residuals. The direction of both persists among primary coders and among respondents with known experience, a check against a data artifact.</p>
 </article>
 </div>
 </section>
@@ -228,7 +228,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 <!-- 05 -->
 <section class="chapter" id="c5">
 <p class="kicker"><span>05</span>Act</p>
-<h2>Make verification visible — in the classroom and in code review.</h2>
+<h2>Make verification visible in the classroom and in code review.</h2>
 <p class="lede">Offer verification practice to frequent users too: usage frequency alone does not show how someone evaluates AI output.</p>
 <div class="grid">
 <article class="rec">
@@ -248,7 +248,7 @@ footer h2{font-size:18px;color:var(--ink);margin:0 0 8px}footer ol,footer ul{pad
 </div>
 <div class="cta">
 <div class="date"><small>Call to action</small>Jan 16, 2027</div>
-<p>Choose one course and one engineering team, document their starting measures, and review the first pilot results — compare completion, checklist adherence and review time with the baselines, then expand, revise or stop.</p>
+<p>Choose one course and one engineering team, document their starting measures, and review the first pilot results. Compare completion, checklist adherence and review time with the baselines, then expand, revise or stop.</p>
 </div>
 </section>
 
@@ -308,10 +308,10 @@ function ranking(){
   const key=el('metric').value, share=key==='guarded_daily_share';
   const rows=Object.entries(s.groups).map(([k,v])=>[k+' years',v[key],k!=='0–4']).sort((a,b)=>b[1]-a[1]);
   bars('rank',rows,share?1:rows[0][1],share?pct:num);
-  el('rankTitle').textContent=share?'By share, 5–9 years ranks first — but the spread is under 4 points':'By headcount, 20+ years ranks first — because it is the largest band';
+  el('rankTitle').textContent=share?'By share, 5–9 years ranks first, but the spread is under 4 points':'By headcount, 20+ years ranks first because it is the largest band';
   el('metricNote').textContent=share
     ?'Share compares training need across cohorts on equal footing. Recommended for prioritizing.'
-    :'Headcount mostly reflects cohort size. Use it, with local enrollment, to size capacity — not to rank need.';
+    :'Headcount mostly reflects cohort size. Use it, with local enrollment, to size capacity, not to rank need.';
 }
 const focal=s.groups['0–4'];
 const pp=(a,b)=>(Math.round(a*1000)/10-Math.round(b*1000)/10).toFixed(1).replace('-','−')+' pp vs peers';
